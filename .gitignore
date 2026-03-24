@@ -1,0 +1,6 @@
+node_modules/
+auth-state/
+*.js
+*.d.ts
+*.map
+.DS_Store
